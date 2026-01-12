@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtualenv
+venv/
+.env/
+
+# Environment / secrets
+.env
+
+# Uploads (dev)
+uploads/
+
+# Alembic
+alembic/versions/__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
